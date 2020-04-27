@@ -1,2 +1,6 @@
-Welcome to the actividad3-esquemadesarrollo-JennyPereira wiki!
+Esquema de desarrollo
+* Propuesta del caso de prueba
+* Fases 
+* Prueba de herramientas y técnicas de reconciliación
+* Comparativa entre herramientas y servicios de reconciliación
 {{https://github.com/Practicum42-MP-20201/actividad3-esquemadesarrollo-JennyPereira/blob/master/Esquema/Mind%20Map%20(1).jpg|Imagen}}
